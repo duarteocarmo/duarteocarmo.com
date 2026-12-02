@@ -1,5 +1,11 @@
 BOOKS = [
     {
+        "title": "No Bad Kids",
+        "author": "Janet Lansbury",
+        "completed_date": "2026-12-02",
+        "rating": 3,
+    },
+    {
         "title": "On Confidence",
         "author": "The School of Life (Alain de Botton, series editor)",
         "completed_date": "2026-11-04",
