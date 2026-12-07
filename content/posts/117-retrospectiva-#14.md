@@ -1,5 +1,5 @@
 title: Retrospectiva #14
-description: A monthly newsletter about life.
+description: OpenBot, DGX Spark, the Riemann hypothesis, Status Anxiety, and an announcement about the Retrospectiva newsletter.
 date: 7th of December 2026
 status: published
 audio: true
