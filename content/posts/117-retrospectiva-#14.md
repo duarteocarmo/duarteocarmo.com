@@ -48,7 +48,7 @@ With that semi-sad note - let's move on.
 <figcaption>My current suite of agents in OpenBot</figcaption>
 </center>
 
-**<a href="https://open.bot/" target="_blank">OpenBot</a>**: In [one of the last Retrospectivas]({filename}/posts/115-retrospectiva-#13.md) I talked about Grok Bot and how it was giving me a productivity boost. I liked having a suite of agents with independent roles/responsibilities. OpenBot gives me exactly that - but it's open source and I can use the subscriptions I already pay for. I don't need to pay for another one. My instance runs 24/7 on a MacBook Air I have right behind me on clamshell mode.
+**<a href="https://open.bot/" target="_blank">OpenBot</a>**: In [one of the last Retrospectivas]({filename}/posts/115-retrospectiva-%2313.md) I talked about Grok Bot and how it was giving me a productivity boost. I liked having a suite of agents with independent roles/responsibilities. OpenBot gives me exactly that - but it's open source and I can use the subscriptions I already pay for. I don't need to pay for another one. My instance runs 24/7 on a MacBook Air I have right behind me on clamshell mode.
 
 **<a href="https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromaxwithgb10fcm1253" target="_blank">Dell Pro Max with GB10</a>**: As you probably know - GPU prices are sky-rocketing. For a long time - I've used Cloud GPUs (Modal, Vast, AWS) to run large ML experiments. But there is something incredibly empowering about having my own little powerful GPU that I can use whenever I want - and for whatever I want. It's not an H100 - but with 128GB of RAM - I can both run and train models comfortably. 
 
