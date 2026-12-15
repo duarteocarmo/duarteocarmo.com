@@ -2,11 +2,11 @@ title: Now is the worst time to go numb
 date: 2026-12-15
 status: published
 description: AI is here. You are scared. Let's talk about it. A short essay. 
-thumbnail: images/118/calcada.webp
+thumbnail: images/118/25-de-abril.webp
 
 <center>
-<a href="{static}/images/118/calcada.webp" target="_blank">
-<img src="{static}/images/118/calcada.webp" alt="A charcoal wave on limestone white, inspired by Lisbon’s calçada portuguesa" style="max-width:100%;border-radius: 2px">
+<a href="{static}/images/118/25-de-abril.webp" target="_blank">
+<img src="{static}/images/118/25-de-abril.webp" alt="A red curve inspired by Lisbon’s Ponte 25 de Abril against a blue and peach sky" style="max-width:100%;border-radius: 2px">
 </a>
 </center>
 
