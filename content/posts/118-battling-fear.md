@@ -1,17 +1,24 @@
 title: Now is the worst time to go numb
 date: 2026-12-15
 status: published
-slug: battling-fear
-description: A conversation with a friend and another with my dad got me thinking about why AI scares us and what we can do about it.
-thumbnail: images/118/cover.webp
+description: AI is here. You are scared. Let's talk about it. A short essay. 
+thumbnail: images/118/calcada.webp
 
 <center>
-<a href="{static}/images/118/oneill-cylinder.webp" target="_blank">
-<img src="{static}/images/118/oneill-cylinder.webp" alt="A farmhouse and fields curving overhead inside an O’Neill cylinder" style="max-width:100%;border-radius: 2px">
+<a href="{static}/images/118/calcada.webp" target="_blank">
+<img src="{static}/images/118/calcada.webp" alt="A charcoal wave on limestone white, inspired by Lisbon’s calçada portuguesa" style="max-width:100%;border-radius: 2px">
 </a>
 </center>
 
-Last week, during a coffee chat with X (who shall remain anonymous), as I was getting ready to jump off the call - they asked: "Do you need to leave now or can we use the last bit of time we have?" "Sure," I said. "What do you want to talk about?" They looked almost scared to ask the question: "I've noticed a lot of my friends and peers in the industry are feeling very negative about the *state of AI* and our industry. Some of them are actually considering leaving as well. Do you also know people like that?"
+Last week, during a coffee chat with X (who shall remain anonymous), as I was getting ready to jump off the call - they asked:
+
+"Do you need to leave now or can we use the last bit of time we have?"
+
+"Sure," I said. "What do you want to talk about?"
+
+They looked almost scared to ask the question:
+
+"I've noticed a lot of my friends and peers in the industry are feeling very negative about the *state of AI* and our industry. Some of them are actually considering leaving as well. Do you also know people like that?"
 
 I was surprised. This is a person that is VERY good at what they do. This is a person that I respect tremendously. They do great work! In fact - a lot of folks also look up to this person as an opinion leader. But here they are now - asking the question as if they have some sort of *fear*? 
 
