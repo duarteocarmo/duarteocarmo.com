@@ -13,6 +13,7 @@ __pycache__/
 .cachedir/
 .env_variables
 content/posts/.obsidian
+content/posts/.sync*
 content/posts/images
 .envrc
 content/posts/attachments
