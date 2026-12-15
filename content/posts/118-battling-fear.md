@@ -1,0 +1,35 @@
+
+Last week, during a coffee chat with X (which will remain anonymous), as I was ready to jump off the call - he asked: "Do you need to leave now or can we use the last bit of time we have?". "Sure" I said - "What do you want to talk about?". They looked almost scared to ask the question: "I've noticed a lot of my friends and peers in the industry are feeling very negative about the *state of AI* and our industry. Some of them are actually considering leaving as well. Do you also know people like that?"
+
+I was surprised. This a person that is VERY good at what they do. This is a person that I respect tremendously. They do great work! In fact - a lot of folks also look up to this person as an opinion leader. But here they are now - popping the question as if they have some sort of *fear*? 
+
+But it's not the first time I see this. 
+
+I actually saw this where I least expected it this summer. I walk into the kitchen - my dad is making toast. "Did you hear what Elon said about doctors?" he asks. "No - what did he say?" - "He said there will be no more doctors by 2030."
+
+My dad. A doctor with ~40 years of experience. Watched a 15 second reel on Instagram (I know - boomers) and was looking to me with that "What do you think about this?" face. The same face X had. 
+
+Everyone has fear. For one reason or another. We are constantly bombarded with news and headlines about the catastrophic, devastating and world-ending effects of AI. It's the end of reality as we know it! We are done!
+
+It's normal to be scared. 
+
+AI and data centers will consume *all* the energy in the world. Everyone **will** get hacked. There will be *no more jobs*. We will all be on universal basic income. There will be no more problems for humans to solve. More wars will get started. The market will collapse. AI will end it all. 
+
+And part of it is correct: Everything is indeed changing rapidly. The pace *is* scary. 
+
+And if you work in technology - everything gets even more accelerated. Your day-to-day workflow probably looks completely different from the same time last year. This is unsettling! All those little things you loved about your day-to-day - stolen from you! You are sad - I get it. Mourning is completely understandable. 
+
+But now that you've mourned - let's think about what comes next. Why did you start working in technology in the first place? I don't know about you, but I love technology & science because they are the best tool I have at my disposal to solve REAL problems. And as we advance - so will that tool. Did you really expect nothing to change? That's what's great about it in the first place - the fact that it changes!
+
+I would also argue that there are have never been more problems in the world! There are issues pretty much everywhere. Wars, hunger, security, public health, the environment, water, education, you name it and there is probably a problem there! There are MANY hard problems to solve *everywhere*. And now - thanks to AI and LLMs (and a bunch of other technologies) - we have an incredibly powerful new tool at our disposal. And some [want to take it away](https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use) - now THAT's scary!
+
+So - if you are ever feeling useless - scared - hopeless - or feeling some sort of AI-induced psychosis. Thinking nothing is worth it anymore. I urge you to do two things. 
+
+**The first is to shut down all the noise around you.** You are consuming way too much. I'm a victim of it too. News? Once a day. YouTube? Here and there. Long form over short form. Deep thinking over shallow. Most of short form content is designed to keep you clicking. Stop. None of it ever comes with the necessary context. 
+
+**The second is to not let anyone stop you from imagining what is POSSIBLE.** The world is full of problems. Your biggest advantage is the ability to spot them! [Why do people in Denmark have to use Facebook](https://maccus.fr/en/theta-danish-social-network/)? Why can't LLMs speak European Portuguese better? Why is everyone still using Slack? Why is cancer still a thing? Why is NVIDIA such a monopoly? How can you help refugees in your country?
+
+There are too many exciting problems in the world left to be solved. Now it's the worst time to go numb. Let's go solve them!
+
+
+
