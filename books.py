@@ -1,5 +1,11 @@
 BOOKS = [
     {
+        "title": "Thinking in Systems",
+        "author": "Donella H. Meadows",
+        "completed_date": "2026-12-28",
+        "rating": 4,
+    },
+    {
         "title": "No Bad Kids",
         "author": "Janet Lansbury",
         "completed_date": "2026-12-02",
