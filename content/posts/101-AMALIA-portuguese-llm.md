@@ -14,7 +14,7 @@ popular: true
 
 In December 2024, the Portuguese government [announced](https://portugal.gov.pt/gc24/comunicacao/noticias/modelo-de-linguagem-em-grande-escala-para-a-lingua-portuguesa) AMÁLIA: a 5.5 Million Euro investment on a large-scale LLM for European Portuguese[ref] When I refer to Portuguese in this post, I mean European Portuguese - it's just shorter - get over it.[/ref].
 
-The other day, while building an [overview](https://doc-public-s3.duarteocarmo.com/pt-llm.html) of the different Portuguese NLP efforts, I stumbled upon the [technical report](https://arxiv.org/pdf/2603.26511)! I couldn't believe my eyes. Much to talk about! Let's get straight to it!
+The other day, while building an [overview](https://s3.duarteocarmo.com/doc-public/pt-llm.html) of the different Portuguese NLP efforts, I stumbled upon the [technical report](https://arxiv.org/pdf/2603.26511)! I couldn't believe my eyes. Much to talk about! Let's get straight to it!
 
 *Actually*, before we do. A quick disclaimer: AMÁLIA is an impressive piece of work. And the researchers should be very proud. But when the investment from the state is this significant, the entire country is the recipient of the work - and so I think it's only fair to ask some hard questions. If you participated on the project and are reading this: Thank you for your work!
 
