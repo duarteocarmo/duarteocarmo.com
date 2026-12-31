@@ -6,7 +6,7 @@ from pelican import signals
 from pelican.contents import Article
 from pelican.generators import ArticlesGenerator
 
-PODCAST_FEED = "https://r2.duarteocarmo.com/podcast.xml"
+PODCAST_FEED = "https://s3.duarteocarmo.com/podcaster/podcast.xml"
 log = logging.getLogger(__name__)
 cache = Cache(".cachedir/")
 
@@ -16,9 +16,11 @@ def download_podcast_feed():
     feed = feedparser.parse(PODCAST_FEED)
     link_to_mp3_map = {}
 
-    for feed in feed.entries:
-        blog_link = feed.link.split("/")[-1]
-        link_to_mp3_map[blog_link] = feed.guid
+    for entry in feed.entries:
+        if not entry.enclosures:
+            continue
+        blog_link = entry.link.split("/")[-1]
+        link_to_mp3_map[blog_link] = entry.enclosures[0].href
 
     return link_to_mp3_map
 

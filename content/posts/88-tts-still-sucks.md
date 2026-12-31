@@ -22,13 +22,13 @@ I started by looking at some of the stuff from [Fish Audio](https://fish.audio/)
 My second-best option on the list was [Chatterbox](https://github.com/resemble-ai/chatterbox). This wave of TTS models comes with major limitations. They're all restricted to short character counts - around 1,000–2,000 characters, sometimes even less. Ask them to generate anything longer, and the voice starts hallucinating or speeds up uncontrollably.
 
 **[XTTS-v2](https://huggingface.co/coqui/XTTS-v2)**
-<audio controls style="width: 75%; display: block;" preload="metadata"><source src="https://r2.duarteocarmo.com/old/xtts_v2.mp3" type="audio/mpeg"></audio>
+<audio controls style="width: 75%; display: block;" preload="metadata"><source src="https://s3.duarteocarmo.com/podcaster/old/xtts_v2.mp3" type="audio/mpeg"></audio>
 
 **[F5-TTS](https://github.com/SWivid/F5-TTS)**
-<audio controls style="width: 75%; display: block" preload="metadata"><source src="https://r2.duarteocarmo.com/old/f5_tts.mp3" type="audio/mpeg"></audio>
+<audio controls style="width: 75%; display: block" preload="metadata"><source src="https://s3.duarteocarmo.com/podcaster/old/f5_tts.mp3" type="audio/mpeg"></audio>
 
 **[Chatterbox](https://github.com/resemble-ai/chatterbox)** (latest version)
-<audio controls style="width: 75%; display: block" preload="metadata"><source src="https://r2.duarteocarmo.com/old/chatterbox.mp3" type="audio/mpeg"></audio>
+<audio controls style="width: 75%; display: block" preload="metadata"><source src="https://s3.duarteocarmo.com/podcaster/old/chatterbox.mp3" type="audio/mpeg"></audio>
 
 The transcript generation process is straightforward. First, text gets extracted from my RSS feed and [pre-processed by an LLM](https://www.notion.so/TTS-still-sucks-29caecef3e2c80bc81ddc9484cab8c59?pvs=21) to make it more "readable". The LLM generates a transcript, a short summary, and a list of links for the show notes. We then chunk the transcript and [fire that off to a bunch of parallel Modal containers](https://github.com/duarteocarmo/podcaster/blob/138d64ad083c2e4355e5f92980762b2d9af7c133/src/podcaster/transcription.py#L52) where we run the Chatterbox TTS model. Once we get everything back, we stitch the wav files together, and _voilà_! The episode is ready. The hosting is an S3 bucket. Really, that’s what you are paying your podcast host for - it’s a lucrative business!
 
